@@ -1,0 +1,45 @@
+openapi: 3.0.0
+info:
+  title: Campus Placement API
+  version: 1.0.0
+servers:
+  - url: http://localhost:5000
+paths:
+  /api/auth/register:
+    post:
+      summary: Register user
+  /api/auth/login:
+    post:
+      summary: Login user
+  /api/student/profile:
+    get:
+      summary: Get student profile
+    put:
+      summary: Update student profile
+  /api/student/drives:
+    get:
+      summary: Get eligible drives
+  /api/student/apply/{driveId}:
+    post:
+      summary: Apply for drive
+  /api/company/drive:
+    post:
+      summary: Create drive
+  /api/company/applicants/{driveId}:
+    get:
+      summary: Get applicants
+  /api/company/shortlist:
+    put:
+      summary: Shortlist candidate
+  /api/admin/stats:
+    get:
+      summary: View placement stats
+  /api/admin/approve-company:
+    put:
+      summary: Approve company
+  /api/test/{id}:
+    get:
+      summary: Get test by id
+  /api/test/submit:
+    post:
+      summary: Submit test
